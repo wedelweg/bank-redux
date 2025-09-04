@@ -9,6 +9,11 @@ export const accountReducer = (state, action) => {
                 ...state, balance: state.balance >= action.payload ?
                     state.balance - action.payload : state.balance
             };
+            case 'PUT_QUOTE':
+                return {
+                    ...state,
+                    quote: action.payload
+                };
         default:
             return state;
     }
